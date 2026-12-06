@@ -678,3 +678,6 @@ for obj in resp.get("Contents", []):
     bronce/meteorologia/aemet_prediccion_playas/year=2026/month=12/day=06/pred_playa_2907509_105636.json 4349 bytes
     bronce/meteorologia/aemet_prediccion_playas/year=2026/month=12/day=06/pred_playa_2908202_105638.json 4363 bytes
 
+## Código fuente
+
+Proyecto completo (scripts, notebook y datos): [pr0301_ingesta_bronce.zip](pr0301_ingesta_bronce.zip)
