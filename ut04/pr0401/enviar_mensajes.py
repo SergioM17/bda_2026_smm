@@ -14,7 +14,7 @@ try:
         region_name=os.environ['AWS_REGION']
     )
 
-    queue_url = 'https://sqs.us-east-1.amazonaws.com/408849649212/Colaprioridad'
+    queue_url = 'https://sqs.us-east-1.amazonaws.com/408849649212/prioridad_2'
 
     mensajes = [
         {"prioridad": "ALTA", "mensaje": "El servidor está caído"},
@@ -26,6 +26,7 @@ try:
             QueueUrl=queue_url,
             MessageBody=json.dumps(datos)
         )
+        print(response)
         print(f"Enviado: {datos} | MessageId: {response['MessageId']}")
 
 except Exception as e:
